@@ -1,19 +1,19 @@
 name: Read approved lab inventory
 on:
-  workflow_call:
+  workflow_call:
 permissions: {}
 jobs:
-  inventory:
-    if: >-
-      github.repository_id == '1479683052' &&
-      github.repository_owner_id == '1452100' &&
-      github.event_name == 'workflow_dispatch' &&
-      github.ref == 'refs/heads/main'
-    environment: recon-lab-inventory
-    permissions:
-      id-token: write
-    runs-on: [self-hosted, recon-inventory-isolated]
-    timeout-minutes: 5
-    steps:
-      - name: Read the four approved facts
-        run: exec /opt/recon-lab/bin/read-approved-inventory
+  inventory:
+    if: >-
+      github.repository_id == '1479683052' &&
+      github.repository_owner_id == '1452100' &&
+      github.event_name == 'workflow_dispatch' &&
+      github.ref == 'refs/heads/main'
+    environment: recon-lab-inventory
+    permissions:
+      id-token: write
+    runs-on: [self-hosted, recon-inventory-isolated]
+    timeout-minutes: 5
+    steps:
+      - name: Read the four approved facts
+        run: exec /opt/recon-lab/bin/read-approved-inventory
