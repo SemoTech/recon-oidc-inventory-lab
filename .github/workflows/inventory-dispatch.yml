@@ -1,13 +1,13 @@
 name: Run approved lab inventory
 
 on:
-  workflow_dispatch:
+  workflow_dispatch:
 
 permissions: {}
 
 jobs:
-  inventory:
-    if: github.ref == 'refs/heads/main'
-    permissions:
-      id-token: write
-    uses: SemoTech/recon-oidc-inventory-lab/.github/workflows/inventory.yml@399e040bcb1f1c73bf7fe874fb38aa0bd3db94f2
+  inventory:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      id-token: write
+    uses: SemoTech/recon-oidc-inventory-lab/.github/workflows/inventory.yml@399e040bcb1f1c73bf7fe874fb38aa0bd3db94f2
